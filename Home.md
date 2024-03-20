@@ -1,4 +1,4 @@
-* Item 1: Ethical Business Plan
+* [Item 1: Ethical Business Plan](https://github.com/aadiego/CS230/wiki/Item-1:-Ethical-Business-Plan)
 * Item 2: Cultural Policy
 * Item 3: Ethics Policy
 * Item 4: YouTube Presentation
