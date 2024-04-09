@@ -2,7 +2,9 @@
 
 **B. Motivation** - 
 
-**C. Summary**: 
+* **C. Summary**:
+
+ 
 
 1. Collaborative
 2. Inclusive
