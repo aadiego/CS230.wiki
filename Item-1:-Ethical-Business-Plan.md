@@ -33,21 +33,15 @@
 		3. Establish a user trust and safety council within six months to oversee community guidelines and policy enforcement.
 
 - **C.3: Ethical Impact(s)/Issue(s)**
-	1. **Brand Recognition and Market Penetration**
-	   Interlink has identified two ethical impacts/issues that may arise including privacy concerns and algorithmic bias. Concerning privacy, when attempting to increase brand recognition and market penetration companies have to collect user data for targeted advertising strategies, often without the consent of the user or in a transparent manner. Secondly, algorithmic bias, which can happen with targeted advertising strategies that unintentionally perpetuate biases, such as racial or gender discrimination, by favoring certain demographics or excluding others from promotional efforts.
+	1. **Brand Recognition and Market Penetration** — Interlink has identified two ethical impacts/issues that may arise including privacy concerns and algorithmic bias. Concerning privacy, when attempting to increase brand recognition and market penetration companies have to collect user data for targeted advertising strategies, often without the consent of the user or in a transparent manner. Secondly, algorithmic bias, which can happen with targeted advertising strategies that unintentionally perpetuate biases, such as racial or gender discrimination, by favoring certain demographics or excluding others from promotional efforts.
 
-	2. **Platform Innovation and Development**
-	   Interlink has identified user trust and safety as an ethical impact/issue that may arise. User trust and safety are always a concern when implementing AI-driven content moderation tools as there is a concern about potential biases or inaccuracies in automated decision-making processes. As a result of false positives or censorship of legitimate content could infringe upon users' freedom of speech/expression.
+	2. **Platform Innovation and Development** — Interlink has identified user trust and safety as an ethical impact/issue that may arise. User trust and safety are always a concern when implementing AI-driven content moderation tools as there is a concern about potential biases or inaccuracies in automated decision-making processes. As a result of false positives or censorship of legitimate content could infringe upon users' freedom of speech/expression.
 
-	3. **Community Well-Being and Safety**
-	   Interlink has identified censorship vs. free speech/freedom of expression as an ethical impact/issue that may arise. Since there is a need to combat harmful content, such as cyberbullying and misinformation, the protection of free speech/freedom of expression rights is a complex ethical dilemma many social media companies have difficulties under or over-correcting on their platform.
+	3. **Community Well-Being and Safety** — Interlink has identified censorship vs. free speech/freedom of expression as an ethical impact/issue that may arise. Since there is a need to combat harmful content, such as cyberbullying and misinformation, the protection of free speech/freedom of expression rights is a complex ethical dilemma many social media companies have difficulties under or over-correcting on their platform.
   
 - **C.4: Ethical Safeguards**
-	1. **Brand Recognition and Market Penetration**
-	   Interlink can reduce or eliminate the two ethical impacts/issues, listed in C.3.i, by collecting necessary data for targeted advertisements. Using this data, we will ensure that the company takes a balanced approach to advertising to both advantaged and disadvantaged groups.
+	1. **Brand Recognition and Market Penetration** — Interlink can reduce or eliminate the two ethical impacts/issues, listed in C.3.i, by collecting necessary data for targeted advertisements. Using this data, we will ensure that the company takes a balanced approach to advertising to both advantaged and disadvantaged groups.
 	   
-	2. **Platform Innovation and Development**
-	   Interlink plans to increase user trust and safety by allowing users to review "sensitive content" marked by the AI-driven moderation tools to confirm whether the content was flagged validly or invalidly. If we receive enough information for marked content, we can use this data to help train our LLM to decrease the number of false flags in the future.
+	2. **Platform Innovation and Development** — Interlink plans to increase user trust and safety by allowing users to review "sensitive content" marked by the AI-driven moderation tools to confirm whether the content was flagged validly or invalidly. If we receive enough information for marked content, we can use this data to help train our LLM to decrease the number of false flags in the future.
 	   
-	3. **Community Well-Being and Safety**
-	   Interlink's user trust and safety council will determine content moderation policies that strike an appropriate balance between safety and censorship in a transparent method of moderation practices and appeals processes. Finally, the composition of the trust and safety council will be disclosed to users to ensure fair and impartial decision-making.
+	3. **Community Well-Being and Safety** — Interlink's user trust and safety council will determine content moderation policies that strike an appropriate balance between safety and censorship in a transparent method of moderation practices and appeals processes. Finally, the composition of the trust and safety council will be disclosed to users to ensure fair and impartial decision-making.
