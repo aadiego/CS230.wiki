@@ -3,10 +3,12 @@ As new technology and AI continue to advance, Interlink understands the necessar
 
 **1. Create a User-Centered Design.**
 
-Interlink prioritizes user well-being, placing high value on community feedback and industry best practices. Three essential elements to the platform's design include: accessibility, visibility, and legibility. Interlink vows to create a comfortable environment for user discussion and engagement, void of senseless advertising and content. A biannual update that incorporates user feedback will help to ensure that Interlink aligns with clearly defined user needs. 
+Interlink prioritizes user well-being, placing high value on community feedback and industry best practices. Three essential elements to the platform's design include: accessibility, visibility, and legibility. Interlink vows to create a comfortable environment for user discussion and engagement, void of senseless advertising and content. The platform will establish transparent community guidelines and features for participation and feedback, allowing users to be heavily involved in the platform's policies. A biannual update that incorporates user feedback will help to ensure that Interlink aligns with clearly defined user needs. 
 
-**2. Avoid Invading User Privacy.** 
+**2. Protect User Privacy.** 
 
 It is not uncommon for companies to collect user data for targeted advertising strategies, often without consent of the user or in a transparent manner. Interlink vows to safeguard privacy by reducing the amount of data collected for targeted advertising and establishing robust security measures to minimize the risk of data leaks.
 
-3. 
+Another potential risk of AI-driven data collection and content moderation is algorithmic bias, which can occur when algorithms automate decisions that can systematically disadvantage certain groups of people. In order to avoid favoring certain groups or excluding others from promotional efforts, Interlink will not be collecting racial or gender demographics. 
+
+**3. **
