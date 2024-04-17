@@ -27,3 +27,7 @@ Mark Zuckerberg is the founder, chairman, and CEO of Meta, a multinational techn
 **2. Jack Dorsey**
 
 Jack Dorsey is the co-founder and former CEO of Twitter, Inc., as well as the co-founder and CEO of Square, a software that facilitates credit credit transactions. X, formerly known as Twitter, grew to be one of the most influential social media platforms, providing a place for public figures, media outlets, businesses, and even government agencies and politicians to share information and directly engage with their audiences. Interlink highly values Dorsey's wealth of experience in content moderation and platform governance as it seeks to create a positive social media environment. 
+
+**3. Tristan Harris**
+
+Tristan Harris is the executive director and co-founder of the Center for Humane Technology (CHT), a nonprofit organization that studies how major technology platforms control the ability of its users to perceive the world. He was also a former Design Ethicist at Google, determined to understand how technology and design choices can affect users' well-being. Interlink believes Harris' research in the ethics behind technology and emphasis on user well-being to be extremely beneficial in the development of the platform. 
